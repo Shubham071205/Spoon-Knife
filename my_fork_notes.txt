@@ -1,1 +1,4 @@
 
+I chose this repository to practise forking.
+It is small and easy to understand.
+It is safe for learning GitHub.
